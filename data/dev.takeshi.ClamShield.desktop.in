@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=ClamShield
+Exec=clamshield
+Icon=dev.takeshi.ClamShield
+Terminal=false
+Type=Application
+Categories=Utility;Security;
+Keywords=GTK;
+StartupNotify=true
+DBusActivatable=true

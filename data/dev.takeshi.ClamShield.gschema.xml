@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="dev.takeshi.ClamShield" path="/dev/takeshi/ClamShield/">
+
+    <key name="enable-logs" type="b">
+      <default>true</default>
+      <summary>Enable scanning logs</summary>
+      <description>Save scan output to log files.</description>
+    </key>
+
+    <key name="scan-puas" type="b">
+      <default>false</default>
+      <summary>Scan for PUAs</summary>
+      <description>Detect potentially unwanted applications.</description>
+    </key>
+
+    <key name="heuristic-scan" type="b">
+      <default>false</default>
+      <summary>Use heuristic scan</summary>
+      <description>Enable heuristic analysis for suspicious patterns.</description>
+    </key>
+
+    <key name="scan-dotfiles" type="b">
+      <default>false</default>
+      <summary>Scan dotfiles</summary>
+      <description>Include hidden files (.*) in the scan.</description>
+    </key>
+
+    <key name="recursive-scan" type="b">
+      <default>false</default>
+      <summary>Recursive scan</summary>
+      <description>Scan directories recursively.</description>
+    </key>
+
+  </schema>
+</schemalist>

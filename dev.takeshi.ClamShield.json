@@ -1,0 +1,33 @@
+{
+  "app-id": "dev.takeshi.ClamShield",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "49",
+  "sdk": "org.gnome.Sdk",
+  "command": "clamshield",
+
+  "finish-args": [
+    "--share=network",
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--device=dri",
+    "--filesystem=host",
+    "--talk-name=org.freedesktop.Flatpak",
+
+
+    "--env=PATH=/app/bin:/usr/bin:/bin:/run/host/usr/bin"
+  ],
+
+  "modules": [
+    {
+      "name": "clamshield",
+      "buildsystem": "meson",
+      "sources": [
+        {
+          "type": "dir",
+          "path": "."
+        }
+      ]
+    }
+  ]
+}

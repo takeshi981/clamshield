@@ -1,0 +1,3 @@
+[D-BUS Service]
+Name=com.example.clamgui
+Exec=@bindir@/clamgui --gapplication-service

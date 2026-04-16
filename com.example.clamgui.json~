@@ -1,0 +1,33 @@
+{
+  "app-id": "com.example.clamgui",
+  "runtime": "org.gnome.Platform",
+  "runtime-version": "45",
+  "sdk": "org.gnome.Sdk",
+  "command": "clamgui",
+
+  "finish-args": [
+    "--share=network",
+    "--share=ipc",
+    "--socket=wayland",
+    "--socket=fallback-x11",
+    "--device=dri",
+    "--filesystem=host",
+    "--talk-name=org.freedesktop.Flatpak",
+
+
+    "--env=PATH=/app/bin:/usr/bin:/bin:/run/host/usr/bin"
+  ],
+
+  "modules": [
+    {
+      "name": "clamgui",
+      "buildsystem": "meson",
+      "sources": [
+        {
+          "type": "dir",
+          "path": "."
+        }
+      ]
+    }
+  ]
+}
